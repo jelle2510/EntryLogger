@@ -1,0 +1,44 @@
+# Build results
+bin/
+obj/
+out/
+
+# Rider-specific
+.idea/
+*.sln.iml
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+
+# DotCover and other JetBrains tools
+*.dotCover
+
+# NuGet packages
+*.nupkg
+*.snupkg
+packages/
+# NuGet restore results
+project.lock.json
+project.assets.json
+*.nuget.props
+*.nuget.targets
+
+# VS Code settings (if someone uses it)
+.vscode/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Build directories of common tools
+publish/
